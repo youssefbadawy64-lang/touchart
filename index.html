@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ORANGE HOME — أثاث عصري</title>
+<title>TouchArt — أثاث عصري</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -984,7 +984,7 @@ footer{background:var(--dark);padding:80px;padding-bottom:40px}
 <header id="header">
   <div class="header-inner">
     <div class="logo">
-      ORANGE<span>HOME</span><div class="logo-dot"></div>
+      Touch<span>Art</span><div class="logo-dot"></div>
     </div>
     <nav>
       <a href="#products">المنتجات</a>
@@ -1082,7 +1082,7 @@ footer{background:var(--dark);padding:80px;padding-bottom:40px}
 <section id="features">
   <div class="features-wrap">
     <div class="section-header reveal">
-      <div class="section-tag">✦ ليه ORANGE HOME</div>
+      <div class="section-tag">✦ ليه TouchArt</div>
       <h2 class="section-title" style="color:#fff">نفرق عن <span>الكل</span></h2>
       <p class="section-sub" style="color:rgba(255,255,255,.5)">نقدم تجربة شراء مختلفة من أول ما تشوف المنتج لحد ما يوصل بيتك</p>
     </div>
@@ -1126,7 +1126,7 @@ footer{background:var(--dark);padding:80px;padding-bottom:40px}
       <div class="about-content reveal">
         <div class="section-header" style="text-align:right;margin-bottom:24px">
           <div class="section-tag">✦ قصتنا</div>
-          <h2 class="section-title">من نحن في<br><span>ORANGE HOME</span></h2>
+          <h2 class="section-title">من نحن في<br><span>TouchArt</span></h2>
         </div>
         <p class="about-txt">
           بدأنا من حلم بسيط: نخلي كل بيت مصري شيك وعصري بأسعار منطقية. من 2018 وإحنا بنحارب عشان نقدم أثاث يليق بيك وبذوقك. 
@@ -1166,7 +1166,7 @@ footer{background:var(--dark);padding:80px;padding-bottom:40px}
       <div class="testimonial-card reveal">
         <div class="quote-icon">"</div>
         <div class="stars">★★★★★</div>
-        <p class="testimonial-text">اشتريت كنبة وطاولة وكانوا أحسن من الصور. المنزل اتغير تماماً. شكراً Orange Home!</p>
+        <p class="testimonial-text">اشتريت كنبة وطاولة وكانوا أحسن من الصور. المنزل اتغير تماماً. شكراً TouchArt!</p>
         <div class="testimonial-author">
           <div class="author-avatar">س</div>
           <div>
@@ -1251,7 +1251,7 @@ footer{background:var(--dark);padding:80px;padding-bottom:40px}
   <div class="footer-inner">
     <div class="footer-top">
       <div>
-        <span class="footer-logo">ORANGE<span>HOME</span></span>
+        <span class="footer-logo">Touch<span>Art</span></span>
         <p class="footer-about">متخصصون في الأثاث العصري بجودة عالية وأسعار تنافسية. هدفنا بيتك يكون مريح وشيك.</p>
         <div class="footer-social">
           <a class="social-btn" href="#">📘</a>
@@ -1288,7 +1288,7 @@ footer{background:var(--dark);padding:80px;padding-bottom:40px}
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2025 <span>ORANGE HOME</span> — جميع الحقوق محفوظة</span>
+      <span class="footer-copy">© 2025 <span>TouchArt</span> — جميع الحقوق محفوظة</span>
       <span class="footer-copy">صُنع بـ ❤️ في مصر</span>
     </div>
   </div>
@@ -1535,7 +1535,7 @@ function submitOrder(){
   const CHAT_ID = "هنا_تحط_الchat_id";
   const items = cart.map((item,i)=>`${i+1}. ${item.name} — ${item.price.toLocaleString()} ج.م`).join('\n');
   const total = cart.reduce((s,i)=>s+i.price,0);
-  const message = `📦 طلب جديد - ORANGE HOME\n\n👤 الاسم: ${name}\n📞 الهاتف: ${phone}\n📍 العنوان: ${addr}\n\n🛍️ المنتجات:\n${items}\n\n💰 الإجمالي: ${total.toLocaleString()} ج.م`;
+  const message = `📦 طلب جديد - TouchArt\n\n👤 الاسم: ${name}\n📞 الهاتف: ${phone}\n📍 العنوان: ${addr}\n\n🛍️ المنتجات:\n${items}\n\n💰 الإجمالي: ${total.toLocaleString()} ج.م`;
 
   fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${encodeURIComponent(message)}`)
     .then(r=>r.json())
